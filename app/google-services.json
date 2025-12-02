@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "16375979710",
+    "project_id": "astra-677cd",
+    "storage_bucket": "astra-677cd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:16375979710:android:486ed22ed60e4955c108ef",
+        "android_client_info": {
+          "package_name": "com.example.astra"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdkbtboqrJUGW7-0gxX2FLpGmlt1eXXH8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
